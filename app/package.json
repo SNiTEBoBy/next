@@ -51,7 +51,7 @@
     "diff": "^4.0.2",
     "htmlhint": "^0.14.1",
     "joi": "^17.2.1",
-    "js-yaml": "^3.14.0",
+    "js-yaml": "^4.2.0",
     "jshint": "^2.11.1",
     "jsonlint": "^1.6.3",
     "jsonlint-mod": "^1.7.5",
